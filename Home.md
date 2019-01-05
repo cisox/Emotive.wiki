@@ -4,7 +4,7 @@ Welcome to Emotive!
 /əˈmōdiv/  
 Expressing a person's feelings rather than being neutrally or objectively descriptive.
 
-[Emotes List](https://github.com/cisox/Emotive/issues)  
+[Emotes List](https://github.com/cisox/Emotive/wiki/Emotes)  
 [CurseForge AddOn Page](https://www.curseforge.com/wow/addons/emotive)  
 [CurseForge Project Page](https://wow.curseforge.com/projects/emotive)  
 [Issues](https://github.com/cisox/Emotive/issues)  
