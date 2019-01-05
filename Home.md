@@ -6,7 +6,7 @@ Expressing a person's feelings rather than being neutrally or objectively descri
 
 [Emotes List](https://github.com/cisox/Emotive/wiki/Emotes)  
 [CurseForge AddOn Page](https://www.curseforge.com/wow/addons/emotive)  
-[CurseForge Project Page](https://wow.curseforge.com/projects/emotive)
+[CurseForge Project Page](https://wow.curseforge.com/projects/emotive)  
 [WoWInterface AddOn Page](https://www.wowinterface.com/downloads/info24873-Emotive.html)  
 [Issues](https://github.com/cisox/Emotive/issues)  
 
